@@ -1,0 +1,31 @@
+{
+  "name": "petrovskie-parusa-booking",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Booking API for Petrovskie Parusa cottages",
+  "scripts": {
+    "dev": "tsx watch src/local.ts",
+    "build": "prisma generate && tsc --noEmit",
+    "start": "tsx src/local.ts",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate deploy",
+    "prisma:seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.15.30",
+    "prisma": "^6.19.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
