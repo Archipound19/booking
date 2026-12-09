@@ -1,21 +1,53 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex,nofollow">
-  <title>Петровские Паруса — Booking API</title>
-  <style>
-    :root{color-scheme:light}*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:#f4f1ea;color:#24211c;font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}.card{width:min(100%,620px);padding:40px;border:1px solid #ded8cc;border-radius:20px;background:#fff;box-shadow:0 18px 60px #30281912}h1{margin:0 0 10px;font-size:clamp(26px,5vw,38px);line-height:1.15}p{margin:10px 0;color:#625d54}.status{display:inline-flex;align-items:center;gap:9px;margin:18px 0;padding:7px 12px;border-radius:99px;background:#edf6ee;color:#276238;font-size:14px;font-weight:650}.dot{width:8px;height:8px;border-radius:50%;background:#329653}code{padding:2px 6px;border-radius:5px;background:#f3f0e9;font-size:.92em}.muted{font-size:13px;color:#827b70}
-  </style>
-</head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172b2b">
+<title>Бронирование — Петровские Паруса</title>
+<style>
+:root{--ink:#182c2c;--muted:#687674;--cream:#f4f2ec;--paper:#fffefa;--line:#e4e3dc;--gold:#b18a53;--green:#284c45}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}button,input,select,textarea{font:inherit}.hero{min-height:310px;padding:30px 24px 74px;background:linear-gradient(115deg,rgba(12,34,34,.92),rgba(12,34,34,.55)),radial-gradient(circle at 80% 20%,#9e9678,#294a46 60%,#172b2b);color:white}.top{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center}.brand{font-family:Georgia,serif;font-size:20px;letter-spacing:.04em}.tag{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#d7c39f}.hero h1{max-width:1100px;margin:55px auto 10px;font:clamp(34px,6vw,58px)/1.06 Georgia,serif;font-weight:400}.hero p{max-width:1100px;margin:0 auto;color:#e1e6df}.wrap{max-width:1100px;margin:-42px auto 70px;padding:0 20px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 55px #132b2714;padding:clamp(22px,4vw,42px)}.steps{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px;color:var(--muted);font-size:13px}.steps span{padding:7px 12px;border-radius:30px;background:#f1f0e9}.steps b{color:var(--green)}h2{font:30px/1.2 Georgia,serif;font-weight:400;margin:0 0 8px}.intro{color:var(--muted);margin:0 0 26px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.field{display:flex;flex-direction:column;gap:7px}.field label{font-size:13px;font-weight:650;color:#445452}.field input,.field select,.field textarea{width:100%;border:1px solid #d9ddd7;border-radius:10px;background:white;padding:13px 14px;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px #b18a531a}.field textarea{min-height:90px;resize:vertical}.wide{grid-column:1/-1}.section{margin-top:28px;padding-top:26px;border-top:1px solid var(--line)}.actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:28px}.submit{border:0;border-radius:10px;background:var(--green);color:white;padding:15px 25px;font-weight:650;cursor:pointer;transition:.2s}.submit:hover{background:#1b3933;transform:translateY(-1px)}.submit:disabled{opacity:.55;cursor:not-allowed;transform:none}.hint{font-size:12px;color:var(--muted)}.notice{display:none;margin-top:18px;padding:14px 16px;border-radius:10px;background:#f8f1e5;color:#634c2c}.notice.show{display:block}.notice.error{background:#fbeeed;color:#8a3029}.notice.success{background:#eaf3ec;color:#285b37}.price{font:25px Georgia,serif;color:var(--green)}.footer{max-width:1100px;margin:0 auto 35px;padding:0 20px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.hero{padding-bottom:65px}.hero h1{margin-top:42px}.panel{padding:22px 18px}.actions{align-items:stretch}.submit{width:100%}.steps{gap:7px}}
+</style></head>
 <body>
-  <main class="card">
-    <h1>Петровские Паруса</h1>
-    <p>Сервис бронирования домиков. Серверная часть размещена и готова принимать запросы после настройки базы данных и переменных окружения.</p>
-    <div class="status"><span class="dot"></span> Booking API online</div>
-    <p>Проверка состояния: <code>/api/health</code></p>
-    <p class="muted">Техническая страница API · 2026</p>
-  </main>
-</body>
-</html>
+<header class="hero"><div class="top"><div class="brand">ПЕТРОВСКИЕ ПАРУСА</div><div class="tag">Отдых у воды</div></div><h1>Забронируйте свой отдых</h1><p>Выберите даты, домик и количество гостей — мы поможем организовать ваш отдых.</p></header>
+<main class="wrap"><section class="panel">
+<div class="steps"><span><b>01</b> Даты и гости</span><span>02 Домик</span><span>03 Контакты</span></div>
+<h2>Планирование поездки</h2><p class="intro">Заполните форму, чтобы проверить возможность бронирования.</p>
+<form id="bookingForm">
+<div class="grid">
+<div class="field"><label for="checkIn">Дата заезда</label><input id="checkIn" name="checkIn" type="date" required></div>
+<div class="field"><label for="checkOut">Дата выезда</label><input id="checkOut" name="checkOut" type="date" required></div>
+<div class="field"><label for="house">Домик</label><select id="house" name="houseId" required><option value="">Загружаем варианты…</option></select></div>
+<div class="field"><label for="guests">Количество гостей</label><select id="guests" name="guestsCount"><option value="1">1 гость</option><option value="2" selected>2 гостя</option><option value="3">3 гостя</option><option value="4">4 гостя</option><option value="5">5 гостей</option><option value="6">6 гостей</option><option value="7">7 гостей</option><option value="8">8 гостей</option></select></div>
+</div>
+<div class="section"><h2>Контактные данные</h2><p class="intro">Укажите, как с вами связаться по заявке.</p>
+<div class="grid">
+<div class="field"><label for="guestName">Ваше имя</label><input id="guestName" name="guestName" autocomplete="name" placeholder="Как к вам обращаться" minlength="2" maxlength="100" required></div>
+<div class="field"><label for="guestPhone">Телефон</label><input id="guestPhone" name="guestPhone" type="tel" autocomplete="tel" placeholder="+7 900 000-00-00" minlength="6" maxlength="30" required></div>
+<div class="field"><label for="guestEmail">Электронная почта</label><input id="guestEmail" name="guestEmail" type="email" autocomplete="email" placeholder="mail@example.ru"></div>
+<div class="field"><label for="comment">Пожелания</label><textarea id="comment" name="comment" maxlength="1000" placeholder="Дополнительная информация (необязательно)"></textarea></div>
+</div></div>
+<div class="actions"><button class="submit" id="submit" type="submit">Отправить заявку</button><span class="hint">Отправка заявки ещё не означает подтверждение бронирования.</span></div>
+<div class="notice" id="notice" role="status" aria-live="polite"></div>
+</form></section></main>
+<footer class="footer"><span>© Петровские Паруса</span><span>Бронирование проживания</span></footer>
+<script>
+(function(){
+const form=document.getElementById('bookingForm'), house=document.getElementById('house'), guests=document.getElementById('guests'), checkIn=document.getElementById('checkIn'), checkOut=document.getElementById('checkOut'), notice=document.getElementById('notice'), submit=document.getElementById('submit');
+const today=new Date();const localDate=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);checkIn.min=localDate;checkOut.min=localDate;
+checkIn.addEventListener('change',()=>{checkOut.min=checkIn.value||localDate;if(checkOut.value&&checkOut.value<=checkIn.value)checkOut.value=''});
+function message(text,type){notice.textContent=text;notice.className='notice show'+(type?' '+type:'')}
+fetch('/api/houses').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(items=>{
+house.innerHTML='<option value="">Выберите домик</option>';
+if(!Array.isArray(items)||!items.length){house.innerHTML='<option value="">Нет доступных вариантов</option>';message('Каталог домиков пока пуст. Для приёма заявок необходимо добавить домики в базу данных.','error');submit.disabled=true;return}
+items.forEach(h=>{const o=document.createElement('option');o.value=h.id;o.textContent=h.name+' · до '+h.capacity+' гостей'+(h.basePrice?' · от '+Number(h.basePrice).toLocaleString('ru-RU')+' ₽/ночь':'');o.dataset.capacity=h.capacity;house.appendChild(o)});
+}).catch(()=>{house.innerHTML='<option value="">Каталог временно недоступен</option>';message('Форма загружена, но каталог и отправка заявок пока недоступны: серверу требуется подключение базы данных (DATABASE_URL) и применение миграций.','error');submit.disabled=true});
+house.addEventListener('change',()=>{const cap=Number(house.selectedOptions[0]?.dataset.capacity||8);Array.from(guests.options).forEach(o=>o.disabled=Number(o.value)>cap);if(Number(guests.value)>cap)guests.value=String(Math.min(cap,2))});
+form.addEventListener('submit',async e=>{e.preventDefault();if(!form.reportValidity())return;if(!house.value){message('Сначала выберите домик из каталога.','error');return}if(checkOut.value<=checkIn.value){message('Дата выезда должна быть позже даты заезда.','error');return}
+submit.disabled=true;submit.textContent='Отправляем…';
+const data=Object.fromEntries(new FormData(form).entries());data.guestsCount=Number(data.guestsCount);
+try{const r=await fetch('/api/bookings',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(data)});const result=await r.json();if(!r.ok)throw new Error(result.error||'Не удалось отправить заявку');message('Заявка №'+result.id+' принята. Мы свяжемся с вами для подтверждения.','success');form.reset();checkIn.min=localDate;checkOut.min=localDate}catch(err){message(err.message||'Ошибка отправки. Попробуйте позже.','error')}finally{submit.disabled=false;submit.textContent='Отправить заявку'}
+});
+})();
+</script></body></html>
